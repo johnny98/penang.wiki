@@ -1,2 +1,2 @@
-ID : ishien98@gmail.com <b>
+ID : ishien98@gmail.com <br>
 PW : gigen3110
