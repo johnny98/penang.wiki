@@ -1,4 +1,3 @@
-## GIT command
 ### Pull
 `$ git pull`
 ### Branch change
