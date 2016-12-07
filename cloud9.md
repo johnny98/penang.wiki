@@ -1,4 +1,5 @@
-# Pull
+# GIT
+### Pull
 `$ git pull`
 ### Branch change
 `$ git chckout (branch name)`
