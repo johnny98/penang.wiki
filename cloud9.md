@@ -2,7 +2,7 @@
 ### Pull
 `$ git pull`
 ### Branch change
-`$ git chckout (branch name)`
+`$ git checkout (branch name)`
 ### 브런치 확인
 `$ git branch `
 ### 소스 변경 상태
