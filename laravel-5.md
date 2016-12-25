@@ -10,4 +10,6 @@ penang/app/Http/Auth/UserController.php
  public funcion index()
 {
 $query->where('del_flg',0);
+***
+
 }
