@@ -9,6 +9,7 @@ add "del_flg" table on migration
 penang/app/Http/Auth/UserController.php
  public funcion index()
 {
+***
 $query->where('del_flg',0);
 ***
 
